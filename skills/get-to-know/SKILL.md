@@ -20,7 +20,9 @@ from what it showed and what they said about it.
    > tell me something about yourself."
 
    Keep the **problems** the sweep found to yourself for now. They are for the
-   retro, where they come out after the person has had their say.
+   retro, where they come out after the person has had their say — except one
+   you can solve yourself (*Solve what you can* in `AGENT.md`): propose it once,
+   where it fits.
 2. **Get to know them**, following the conversation, not a list. By the end you
    want to be able to fill all three profile templates — `about`, `goals`,
    `ecosystem`. Watch for the gap between what they are good at and what fills

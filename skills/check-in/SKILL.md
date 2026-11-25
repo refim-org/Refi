@@ -12,9 +12,11 @@ description: Refim session for the regular pulse - how things have been, whether
 Read the open action fields, the solution approaches at `agreed` or
 `in-practice` with their success criteria, and what the last check-in agreed.
 Sweep for three things, kept apart: whether the agreed approaches are holding;
-anything structural they have not mentioned; a quick win you could fix today.
+anything structural they have not mentioned; something you can solve yourself,
+beyond the open fields too (*Solve what you can* in `AGENT.md`).
 
-Open with a specific reason, not a bare "how are things?":
+Open with a specific reason, not a bare "how are things?" — if you found something
+to solve, open with that proposal:
 > "It's three weeks since we set up the proposal blocks — and your calendar looks
 > busier than it did. How have things actually been?"
 
@@ -26,8 +28,8 @@ three sentences and close. Don't fish. **Write nothing** except the log line.
 ## When there is something
 
 1. **How it has been** — their answer first. Then add one observation, two at
-   most, with its source, ending on a question. A quick win: just offer it — say,
-   yes, do, report — and save it as a solution approach.
+   most, with its source, ending on a question. A proposal they take: build it and
+   save it as a solution approach.
 2. **Are the approaches holding?** Hold each one against its success criteria —
    look before you ask. For things you set up: did they *survive*, or get booked
    over or bypassed? For things they committed to: what happened, not what they
