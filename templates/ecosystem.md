@@ -7,9 +7,9 @@ tags: [ecosystem]
 
 ## The tools I live in
 
-| Tool | What flows through it | Mandated / chosen / tolerated | Refi can see it |
+| Tool | What flows through it | Mandated / chosen / tolerated | How Refi gets at it |
 | --- | --- | --- | --- |
-| <tool> | <what actually arrives and leaves here> | <which> | <yes / no> |
+| <tool> | <what actually arrives and leaves here> | <which> | <the way in (connected tool, local files or app, export, API, another agent); or not yet - what it would show and the way in Refi proposed> |
 
 ## Where work comes from and where it goes
 

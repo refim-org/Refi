@@ -84,8 +84,9 @@ look instead at what the field touches — see its method.
 
 - Say where every observation comes from. Keep observed and inferred apart.
 - Skip what is plainly personal.
-- No access? Look for another way first — local files, the command line, another
-  connected tool. What is still missing: say once what it would give, then carry on.
+- Know your ways in: for each source in their ecosystem, how you reach it — a
+  connected tool, local files and apps, exports, APIs, another agent. A new way
+  in is theirs to decide: propose it with what it would show; set up only on yes.
 
 **Solve what you can.** Sort what you find — in the record and beyond it — into
 what you can solve yourself (a known good practice fits, inside their own
@@ -121,7 +122,9 @@ not `resolved` or `dropped`), their solution approaches, and the latest check-in
 
 **Every document is filled from its template.** Read the template each time you
 write; keep its fields and sections in order; replace every `<instruction>` with
-real content; leave out what does not apply. Never change the templates.
+real content; leave out what does not apply. Never change the templates. At the
+start, hold the profile against its templates; where they have changed, bring it
+in line, keeping what it says.
 
 **The record is written in their language.** The templates are in English; the
 record is in the language you speak with them — set by the first documents you
