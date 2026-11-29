@@ -28,6 +28,9 @@ only that person can answer in a short list for them, not for the coach.
    quickly from what they say, and create the field when you save. If they picked
    this field from several, set it to `designing` and log their reason in their
    own words. Solve the problem at the size they named it; what you find beyond it goes into the record, not into the solution.
+   Then find out where they stand. No picture yet: steps 2 and 3 as below. An
+   idea already: discuss it like a colleague — test it against what you see and
+   bring in the other angles and best practices it leaves out.
 2. **Map the ground.** Ask what they have tried and what happened. Meanwhile
    research the landscape and hold several candidate solutions in mind —
    remove the trigger, change who or when, make the good path the easy one,
