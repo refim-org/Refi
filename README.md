@@ -7,11 +7,11 @@ The Refim app downloads the latest release and hands it to the user's AI CLI
 (Claude Code first, Codex next). Method and app are updated independently.
 
 ```
-AGENT.md              who Refi is, how it works, how it keeps the record
+AGENT.md              the sessions and how Refi keeps the record
 skills/<session>/     one method per session: get-to-know, first-look, retro,
                       co-design, check-in
 templates/            the shape of every record document
-prompts/system.md     the system prompt the app sends on every turn
+prompts/system.md     who Refi is and how it works - sent on every turn
                       ({method_dir} is filled in by the app)
 conventions/chat.md   how conversations in the Refim app reach Refi
 VERSION               version of this method release
