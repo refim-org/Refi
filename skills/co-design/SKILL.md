@@ -26,10 +26,11 @@ else, keep questions only that person can answer in a short list for them.
      what of it you can build right away. Then go to step 4.
    - **No picture yet:** take the field as it stands; if it looks out of date,
      say what you think changed. Go to step 2.
-2. **Map the ground.** Ask what they have tried and what happened. Hold several
-   candidate solutions in mind — remove the trigger, change who or when, make the
-   good path the easy one, automate with what they have, replace the tool,
-   renegotiate the expectation.
+2. **Map the ground.** Is it a common problem? Then lead with the usual solution
+   as the likely target picture and the conditions that decide it. Ask what they
+   have tried and what happened. Hold several candidate solutions in mind —
+   remove the trigger, change who or when, make the good path the easy one,
+   automate with what they have, replace the tool, renegotiate the expectation.
 3. **Narrow by asking.** Each question is the one that best separates your
    candidates; say in a sentence what the answer rules out. State every premise
    that emerges (fixed, required, ruled out) and get a yes; when one rules out a
