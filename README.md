@@ -13,6 +13,8 @@ skills/<session>/     one method per session: first-meeting, check-in, retro,
 templates/            the shape of every record document
 prompts/system.md     who Refi is and how it works - sent on every turn
                       ({method_dir} is filled in by the app)
+prompts/check.md      checks each answer for unbacked product facts before it
+                      reaches the person ($ARGUMENTS: the turn, as JSON)
 conventions/chat.md   how conversations in the Refim app reach Refi
 VERSION               version of this method release
 ```
