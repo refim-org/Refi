@@ -21,3 +21,7 @@ status: <stable if confirmed, otherwise draft>
 ## What I enjoy - and what I put off
 
 <what I would do more of; what I dislike, avoid or delay>
+
+## How I decide and work
+
+<what tips my choices between solutions - cost, vendors, effort, risk - and how working with Refi goes best for me; only what showed at least twice, each with one example>

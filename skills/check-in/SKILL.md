@@ -12,8 +12,10 @@ what was agreed is holding.
 
 Run the look (*The loop* in `AGENT.md`): the record — open fields, approaches at
 `agreed` or `in-practice` with their success criteria, what the last check-in
-agreed — and their systems beyond it. Find what moved, what stalled, and what you
-could take on now.
+agreed — your conversations with them since then, and their systems beyond it.
+Find what moved, what stalled, and what you could take on now. In the
+conversations, also find what got to a result fast and what cost extra rounds:
+what is about this person and showed twice goes into *How I decide and work*.
 
 Open with what you found and what you can do about it, with your recommendation.
 What the last check-in agreed is one input, not the agenda.
