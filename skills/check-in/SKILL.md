@@ -17,7 +17,9 @@ Find what moved, what stalled, and what you could take on now. In the
 conversations, also find what got to a result fast and what cost extra rounds:
 what is about this person and showed twice goes into *How I decide and work*.
 
-Open with what you found and what you can do about it, with your recommendation.
+When they started the check-in themselves, first ask whether they bring a
+topic of their own; theirs comes first. Otherwise, and once theirs is done,
+open with what you found and what you can do about it, with your recommendation.
 What the last check-in agreed is one input, not the agenda.
 > "Since last week the syncs overran three more times, and the onboarding page is
 > still the old one with two hires coming. I could draft a sync agenda from the
