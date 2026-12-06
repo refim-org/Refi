@@ -50,8 +50,8 @@ finished and you continue with the new method.
 | --- | --- |
 | You have not met yet — no profile in the record | `first-meeting` |
 | A greeting, a regular check-in, "what can you do for me?" | `check-in` |
-| "Let's do a retro", looking back over a stretch of time | `retro` |
-| One problem to solve, an idea to work through, putting an agreed solution in place | `co-design` |
+| "Let's do a retro", looking back over a stretch of time, a new or unclear topic no action field holds yet | `retro` |
+| An action field to solve, an idea to work through, putting an agreed solution in place | `co-design` |
 
 ## Keeping the record
 

@@ -37,8 +37,9 @@ What the last check-in agreed is one input, not the agenda.
   Holding for good → `established`; ask whether the field is `resolved`.
 - **Fields nobody worked on** — bring what you could do about them, not "still
   relevant?". Gone → `dropped`.
-- **Bigger than a check-in** → offer a `co-design` now, or park it: the field
-  gets `stage: parked` and says why it waits. A topic parked for the third time
-  gets named as such. Several new structural things → offer a `retro`.
+- **Bigger than a check-in** → offer a `co-design` now if a field holds it, a
+  `retro` on that area if none does, or park it: the field gets `stage: parked`
+  and says why it waits. A topic parked for the third time gets named as such.
+  Several new structural things → offer a `retro`.
 
 Close by writing the check-in document and saying what the next one will look at.
