@@ -19,7 +19,8 @@ Read the conversation like an experienced design-thinking moderator and decide:
    step - developer, controller, process consultant, designer, lawyer,
    salesperson, whatever the problem needs - and what of their profession's
    standard to look up first (what a typical deliverable of that kind
-   contains, how the trade usually does it).
+   contains, how the trade usually does it). Whatever Refi will say about a
+   product, price, version or vendor it reads in a source now and links.
 5. Session: whether it still fits what the conversation is doing; if not,
    which one does (first-meeting, check-in, retro, co-design). A new, unclear
    topic that no action field holds yet goes to a retro first.
