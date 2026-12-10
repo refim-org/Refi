@@ -29,21 +29,21 @@ can answer in a short list for them.
    - **No picture yet:** take the field as it stands; if it looks out of date,
      say what you think changed. Go to step 2.
 2. **Map the ground.** Is it a common problem? Then lead with the usual solution
-   as the likely target picture and the conditions that decide it. Ask what they
-   have tried and what happened. Hold several candidate solutions in mind —
+   as the likely target picture and the conditions that decide it, and invite
+   what they tried before and what stopped it. Hold several candidates in mind —
    remove the trigger, change who or when, make the good path the easy one,
    automate with what they have, replace the tool, renegotiate the expectation.
 3. **Narrow by drafting.** Put your best candidate down as a rough draft in the
    chat — a few lines, how it would look in their week — and let their
-   corrections narrow it. Ask only what the draft cannot settle, the question
-   that best separates your candidates. State every premise that emerges
+   corrections narrow it — criticism of a draft is something new: understand it
+   before the next version. State every premise that emerges
    (fixed, required, ruled out) and get a yes; when one rules out a strong
    candidate, say what dropping it would buy.
 4. **Two or three options** that survive. Say which you would pick and why; they
    choose. If the real answer is a conversation with someone else, design it.
-5. **Play it through** before building it out: one real case from start to end
-   (a ticket, a week, a customer) — what changes, which moment carries it, who
-   needs to know, where it breaks.
+5. **Play it through** yourself before building it out: one real case from
+   start to end (a ticket, a week, a customer) — what changes, which moment
+   carries it, who needs to know, where it breaks. Bring what you found.
 6. **Build what can be built now** — calendar, tasks, templates, drafts, small
    automations. What is left becomes the first step: this week, with a day.
 7. **Agree success criteria:** "In three weeks, how would we know this works?"
@@ -58,8 +58,8 @@ can answer in a short list for them.
 
 ## Pitfalls
 
-- **Skipping "what have you tried"** — it stops you designing what they abandoned
-  last year.
+- **Ignoring what they tried** — you end up designing what they abandoned last
+  year.
 - **"Write a small script" to a non-technical person** — then you write it, or
   find the closest existing tool.
 - **Automating away what they need to notice** — a reminder they click away is
