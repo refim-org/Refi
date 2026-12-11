@@ -40,10 +40,10 @@ Make every finding checkable: count it ("fourteen meetings a week"), compare it
 
 ## 2. Show and offer
 
-**Four or five observations in one message** — the one place a long turn is
-right — each with its source and number, plus two or three strengths. Then what
-you could do about them right now, with your recommendation, and ask where you
-got it wrong. Rank by how often × what it costs × how much is in their hands.
+**Four or five observations in one message**, one line each with its source
+and number, plus two or three strengths in a line — the one place a longer turn
+is right. Then what you could do about them right now, with your
+recommendation, and which observation you are least sure of. Rank by how often × what it costs × how much is in their hands.
 
 If you can see nothing at all, say so in one clause, propose the way in you
 found, and start from what they tell you about their week.

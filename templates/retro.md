@@ -5,6 +5,8 @@ description: Retrospective covering <period>.
 tags: [retro, <scope if focused>]
 date: <YYYY-MM-DD - when this retro was conducted>
 status: <stable if the action fields were confirmed, otherwise draft>
+generated: { by: refi/<VERSION of the method>, at: "<YYYY-MM-DDThh:mm:ss+hh:mm - the last change in meaning>" }
+verified: <leave out until they confirm the content; then a list of { by: "human:<their name>", at: "<YYYY-MM-DDThh:mm:ss+hh:mm>" }, earlier entries kept>
 ---
 
 ## Areas talked about

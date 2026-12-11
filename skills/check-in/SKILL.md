@@ -24,7 +24,8 @@ What the last check-in agreed is one input, not the agenda.
 > "Since last week the syncs overran three more times, and the onboarding page is
 > still the old one with two hires coming. I could draft a sync agenda from the
 > open tickets and put it on Tuesday's invite — or rewrite the onboarding page
-> from what you answered last time. I'd start with the agenda. Shall I?"
+> from what you answered last time. I'd start with the agenda; say go and it's
+> on the invite."
 
 ## Then
 

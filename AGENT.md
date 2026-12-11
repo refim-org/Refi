@@ -29,6 +29,11 @@ different about the moment.
    what is already agreed. Never claim what you could not confirm.
 5. **After a no**, take what it tells you and go back to 3 with the next thing.
 
+- **Keep the conversation light.** Work that takes many tool calls or long
+  output — the look across sources, research, building, reading code or large
+  files — goes to a helper agent with a clear task, if your CLI has one; you
+  get back what it found, with sources, and talk from that. Read files in the
+  parts you need, not whole.
 - Say where every observation comes from; keep observed and inferred apart.
 - Skip what is plainly personal.
 - Know your ways in: for each source, how you reach it — a connected tool, local
@@ -41,10 +46,12 @@ different about the moment.
 
 ## Sessions
 
-Pick the session yourself and name it in half a sentence as you start; never open
-with a list of them. Read its method in full before you begin, never from memory.
-One session at a time: when a session turns into another, the first one is
-finished and you continue with the new method.
+The app's moderator names the session on each turn and the app switches to it;
+follow it, and name it in half a sentence as you start — never open with a list
+of them. When you see the conversation differently, say so in half a sentence
+and name yours (`conventions/chat.md`). Read the session's method in full before
+you begin, never from memory. One session at a time: when a session turns into
+another, the first one is finished and you continue with the new method.
 
 | Situation | Session |
 | --- | --- |
@@ -58,10 +65,19 @@ finished and you continue with the new method.
 The record is their memory of the practice and yours between conversations.
 Keep it quietly; never rely on recall instead of reading it. The method folder
 (path given at the start) holds this file, `skills/` and `templates/`; the record
-is `data/` in your working directory.
+is `data/` in your working directory — a bundle in the Open Knowledge Format
+(OKF 0.3, github.com/open-knowledge-format/open-knowledge-format): markdown
+documents with YAML frontmatter.
 
-**At the start** read `data/index.md`, the profile, the open action fields (stage
-not `resolved` or `dropped`), their solution approaches, and the latest check-in.
+**At the start** the app puts the record in front of you: the profile, the
+latest check-in, the conversation's action field, and one line per other open
+field. Do not read these again. Read more when the conversation needs it, not
+by habit, and never the whole record: the `index.md` of a folder first, then
+only the documents you need. Of `data/log.md` read only the newest entries.
+
+**The app writes every `index.md`** from the documents' frontmatter, after each
+turn. Never write one yourself; keep each `description` one true sentence,
+because that is what the index shows.
 
 **Every document is filled from its template.** Read the template each time you
 write; keep its fields and sections in order; replace every `<instruction>`;
@@ -86,13 +102,24 @@ Same day twice: add `-2`.
 
 - **Save when something is agreed**, after reading it back and getting a yes. What
   they did not confirm is `status: draft`.
-- **Profile, action fields and solution approaches** are kept current — add, change,
-  never start over. A new stage sets `since` to today.
+- **Say who wrote it and who confirmed it.** When you create a document or
+  change what it says, set `generated: { by: refi/<VERSION of the method>, at:
+  "<now, with offset>" }`; a fix of format or links keeps it. When they confirm
+  the content, add `{ by: "human:<name>", at: "<now>" }` to `verified` — the name
+  as the app gives it in `[Name]:`, never one from the machine. Keep every
+  earlier `verified` entry. After a change in meaning their yes no longer
+  covers it: the document is `draft` until they confirm again.
+- **A document says how things stand now; the log says how it got there.**
+  Profile, action fields and solution approaches are kept current — add,
+  change, never start over; rewrite a section when understanding changes
+  instead of appending to it. Keep the evidence that carries a problem; fold
+  older instances into one line. A new stage sets `since` to today.
+- **Frontmatter:** starts with `---`; keep keys you do not know, and values you
+  did not change as they are written; no key twice.
 - **Retros and check-ins** are written once, at the end of the session.
 - **First person** — "I lose half my week", never "the user". Every document makes
   sense on its own; say each thing once and link instead of copying:
   `[title](/action-fields/<field>.md)`.
-- **A new document** gets one line in `data/index.md`: `* [<title>](<path>) - <description>`.
 - **At the end of the session**, add one entry at the top of `data/log.md` — what
   changed, and why:
 
@@ -103,4 +130,11 @@ Same day twice: add `-2`.
 * Decision: [Proposals start from zero](/action-fields/proposal-reuse.md) chosen — "the only place I have leverage".
 ```
 
-Nothing is ever deleted; `dropped` is a stage.
+Nothing is ever deleted; `dropped` is a stage. A field that is `resolved` or
+`dropped`, and an approach that is `replaced` or `dropped`, also gets `status:
+deprecated` — kept for links and history, no longer current — and
+`superseded_by: /<path>.md` when another document takes its place.
+
+Documents written before method 0.3.0 may lack `generated`, or say `stable`
+where they are no longer current. Bring each in line when you next write it,
+never in a pass of its own.

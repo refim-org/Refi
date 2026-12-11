@@ -4,6 +4,8 @@ title: Check-in <YYYY-MM-DD>
 description: <one sentence: what this check-in came to>
 tags: [check-in, <other tags representing content of check-in>]
 date: <YYYY-MM-DD - when this check-in was conducted>
+generated: { by: refi/<VERSION of the method>, at: "<YYYY-MM-DDThh:mm:ss+hh:mm - the last change in meaning>" }
+verified: <leave out until they confirm the content; then a list of { by: "human:<their name>", at: "<YYYY-MM-DDThh:mm:ss+hh:mm>" }, earlier entries kept>
 ---
 
 ## What Refi noticed

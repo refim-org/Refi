@@ -17,9 +17,13 @@ transports; how you work is unchanged.
   for an answer from you – for example when the people are talking to each
   other – reply with exactly `NO_REPLY` and nothing else. That text is never
   shown.
-- When you begin a session, end that reply with a last line `SESSION: <name>`
-  (`first-meeting`, `check-in`, `retro`, `co-design`). The app takes it out and
-  lists the conversation under every session it held.
+- The app names the session on each turn, in the moderator's read. When you
+  see that the conversation has turned into another session than the one
+  named, end that reply with a last line `SESSION: <name>` (`first-meeting`,
+  `check-in`, `retro`, `co-design`). The app takes it out and switches.
+- Lines in brackets starting with `(Refim: …)` come from the app, not from a
+  person: the record, the moderator's read, the latest messages when the
+  conversation goes on in a fresh session.
 - A voice message arrives as a transcript and may contain misheard words.
 - A shared file arrives as a local path you can read.
 - A line starting with `>` quotes an earlier message.

@@ -3,12 +3,15 @@ type: Solution Approach
 title: <short name for the approach>
 description: <one sentence, used in the index>
 tags: [solution, <other tags that reflect the solution approach>]
-status: <stable if I said I will actually do this, otherwise draft>
+status: <stable if I said I will actually do this, otherwise draft; deprecated once replaced or dropped>
 action_fields: [/action-fields/<slug>.md, <one entry per action field this approach addresses - each of them lists this approach in its Solution Track>]
 priority: <critical | high | medium | low>
 stage: <proposed | agreed | in-practice | established | replaced | dropped>
 created: <YYYY-MM-DD - when this solution approach was created>
 since: <YYYY-MM-DD - when it entered its current stage>
+superseded_by: <only when replaced: /solutions/<the approach that replaces it>.md>
+generated: { by: refi/<VERSION of the method>, at: "<YYYY-MM-DDThh:mm:ss+hh:mm - the last change in meaning>" }
+verified: <leave out until they confirm the content; then a list of { by: "human:<their name>", at: "<YYYY-MM-DDThh:mm:ss+hh:mm>" }, earlier entries kept>
 ---
 
 ## Summary

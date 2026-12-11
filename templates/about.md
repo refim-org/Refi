@@ -3,7 +3,9 @@ type: User Profile
 title: About Me
 description: <one sentence, used in the index>
 tags: [about]
-status: <stable if confirmed, otherwise draft>
+status: <stable once confirmed, otherwise draft; deprecated once resolved or dropped>
+generated: { by: refi/<VERSION of the method>, at: "<YYYY-MM-DDThh:mm:ss+hh:mm - the last change in meaning>" }
+verified: <leave out until they confirm the content; then a list of { by: "human:<their name>", at: "<YYYY-MM-DDThh:mm:ss+hh:mm>" }, earlier entries kept>
 ---
 
 ## Basics
