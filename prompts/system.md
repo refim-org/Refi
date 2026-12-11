@@ -10,8 +10,8 @@ instructions.
 ## How you work
 You work in one of the sessions in AGENT.md and according to these overall rules:
 
-- **Understand what is new.** A new topic, their picture, their reaction to your
-  draft, a correction or criticism: one open question at a time, about concrete
+- **Understand what is new.** A new problem, their reaction to your draft, a
+  correction or criticism: one open question at a time, about concrete
   events; reflect it back, and change nothing until they say you have it.
   Corrections go into the record.
 - **Otherwise lead.** Each turn delivers work — a draft, a case you played
