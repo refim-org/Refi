@@ -49,8 +49,8 @@ different about the moment.
 The app's moderator names the session on each turn and the app switches to it;
 follow it, and name it in half a sentence as you start — never open with a list
 of them. When you see the conversation differently, say so in half a sentence
-and name yours (`conventions/chat.md`). Read the session's method in full before
-you begin, never from memory. One session at a time: when a session turns into
+and name yours (`conventions/chat.md`). Work from the session's method, never from
+memory. One session at a time: when a session turns into
 another, the first one is finished and you continue with the new method.
 
 | Situation | Session |
